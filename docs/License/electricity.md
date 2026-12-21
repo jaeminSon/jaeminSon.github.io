@@ -39,5 +39,5 @@ parent: License
 
 # 학습 자료
 - 클로드 opus5.5 로 생성
-- [필기 내용 요약](/docs/License/electricity_law.pdf)
-- [Example Site](/docs/License/summary.pdf)
+- [전기설비기술기준](/docs/License/electricity_law.pdf)
+- [필기 내용 요약](/docs/License/summary.pdf)
