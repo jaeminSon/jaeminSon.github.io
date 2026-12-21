@@ -36,3 +36,7 @@ parent: License
 
 # 학습 방법
 - 회로, 제어, 전자기학, 전력공학은 공식과 유도과정을 체화.
+
+# 학습 자료 (클로드 opus5.5 로 생성)
+- [필기 내용 요약](/docs/Licens/electricity_law.pdf)
+- [Example Site](/docs/License/summary.pdf)
