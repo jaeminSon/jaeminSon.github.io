@@ -1,6 +1,7 @@
 ---
 title: 0. 준비
 parent: License
+nav_order: 0
 ---
 
 # 목표

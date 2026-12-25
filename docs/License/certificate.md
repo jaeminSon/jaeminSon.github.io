@@ -1,6 +1,7 @@
 ---
 title: 1. 일본대학 학력증명
 parent: License
+nav_order: 1
 ---
 
 # 학점은행

@@ -1,6 +1,7 @@
 ---
 title: 3. 전기기사, 전기공사기사
 parent: License
+nav_order: 3
 ---
 
 # 시험 범위

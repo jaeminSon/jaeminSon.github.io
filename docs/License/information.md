@@ -1,6 +1,7 @@
 ---
 title: 2. 정보처리기사
 parent: License
+nav_order: 2
 ---
 
 # 필기
